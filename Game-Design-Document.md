@@ -1,11 +1,11 @@
 Versão 1.0
 
-|Versão|Autor|
-|------|-----|
-|1.0|Gabriel Viana|
+|Versão|Autor|Descrição|
+|------|-----|---------|
+|1.0|Gabriel Viana|Forma Inicial do GDD|
 
 # **Force Gama Attack**
-Escrito por OctaBit
+Escrito por Grupo X
 
 
 ## História
@@ -25,7 +25,36 @@ Escrito por OctaBit
 
 ### Requisitos Tecnológicos(Desenvolvimento)
 -TODO
-* Ferramentas utilizadas,
-* 
-* 
-* 
+* Ferramentas utilizadas
+-TODO, listar tecnologias(Engines, Linguagem de programação), como vai ser desenvolvido(via código, ou ferramentas de criação de jogos, ou mesmo os frameworks utilizados)
+
+### Front-end
+(Incluir imagens nos tópicos) 
+* Tela inicial(Menu Principal)
+-TODO, mostrar todo o conteúdo dos menus de forma detalhada
+* Telas de carregamento
+-TODO,
+* FLuxo das telas
+-TODO, descrever o fluxo das telas no jogo
+# Cameras
+-TODO, descrever a camera utilizada, justificando a utilização
+# Sistema de HUD
+-TODO, descrever a disposição dos elementos na tela de gameplay(Barra de vida, escudo, etc)
+# Personagem(No caso, nave)
+-TODO, descrição de peças, power-ups, inventário, etc
+# Metricas do jogador
+-TODO, numero de mortes, eliminações, fases jogadas, etc
+# Recompensas
+-TODO, descrever recompensas conquistadas e o que fazer para conquistá-las
+# Pontuação
+-TODO, incluir numero de medalhas e pontos e como consegui-los
+# Progressão do Jogo
+-TODO, detalhar progresso conquistado pelo jogador
+# Mecânicas do jogo
+-TODO, descrever como funcionam as mortes, os poderes especiais, bonus, etc
+# Descrição das fases
+-TODO, descrever onde se passa, música, recompensas, como chegar àquela fase, etc
+# Inimigos
+-TODO, descrever as formas dos inimigos, tipos de ataques e recompensas possíveis por matar determinado inimigo
+# Chefes
+-TODO, Descrever fases, poderes e história(caso exista) de cada chefe.
