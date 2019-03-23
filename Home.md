@@ -9,7 +9,8 @@
 |Nome|Matrícula|GitHub|
 |----|---------|------|
 |Eduardo Lima|16/0049458||
-|Gabiel Viana |16/0120942|@GabrielDViana|
+|Gabiel Viana|16/0120942|@GabrielDViana|
+|Isaac Borges|11/0121996|@isaacborges|
 |João Lucas|16/0009758|@jlucassr|
 |João Vítor|16/0010195|@joaovitorml|
 |Lucas Vítor|16/0052432|@Lucas362|
