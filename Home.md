@@ -8,6 +8,9 @@
 
 |Nome|Matrícula|GitHub|
 |----|---------|------|
+|Eduardo Lima|16/0049458||
 |João Lucas|16/0009758|@jlucassr|
 |João Vítor|16/0010195|@joaovitorml|
+|Lucas Vítor|16/0052432|@Lucas362|
 |Luciano Santos|16/0013321|@lucianosz7|
+|Rossicler Rodrigues|16/0154197|@rossicler|
