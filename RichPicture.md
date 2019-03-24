@@ -9,3 +9,8 @@ Antes da data da primeira dinâmica, o grupo reuniu-se para que no dia da dinâm
 ### **Rich Picture 1**
 
 ![Rich Picture 1](https://i.imgur.com/SL7Eego.jpg)
+Rich Picture feito por Isaac Borges
+
+### **Rich Picture 2**
+
+### **Rich Picture 3**
