@@ -12,6 +12,8 @@
 
 ## Seminário 1
 
+* [Princípio de Pareto](Pareto)
+
 ***
 
 ## Dinâmica 2
