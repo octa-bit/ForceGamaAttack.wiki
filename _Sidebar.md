@@ -7,6 +7,7 @@
 
 * [Rich Pictures](RichPicture)
 * [Mapas Mentais](MapaMental)
+* [Brainstorming](Brainstorming)
 
 ## Seminário 1
 
