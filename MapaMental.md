@@ -17,3 +17,13 @@ Mapa Mental feito por Isaac Borges
 Mapa Mental feito por Rossicler Júnior
 
 ### **Mapa Mental 3**
+
+![Mapa Mental 3](https://i.imgur.com/9vfICuC.png)
+
+Mapa Mental feito por João Vítor Morandi Lemos
+
+### **Mapa Mental 4**
+
+![Mapa Mental 4](https://i.imgur.com/zrW0TL5.png)
+
+Mapa Mental feito por João Vítor Morandi Lemos
