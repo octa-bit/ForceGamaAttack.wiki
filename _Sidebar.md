@@ -5,7 +5,7 @@
 
 ## Dinâmica 1
 
-* [RichPicture](RichPicture)
+* [Rich Pictures](RichPicture)
 * [Mapas Mentais](MapaMental)
 
 ## Seminário 1
