@@ -14,6 +14,6 @@ Mapa Mental feito por Isaac Borges
 ### **Mapa Mental 2**
 
 ![Mapa Mental 2](https://i.imgur.com/ziGKWbs.jpg)
-Mapa Mental feito por Rossicler Júnior
+Mapa Mental feito por Rossicler Rodrigues
 
 ### **Mapa Mental 3**
