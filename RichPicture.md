@@ -1,6 +1,7 @@
 |Versão|Autor|Descrição|
 |------|-----|---------|
 |1.0|Isaac Borges|Forma Inicial|
+|1.1|Lucas Vitor|Rich Picture 2|
 
 # **Rich Pictures**
 
@@ -12,5 +13,8 @@ Antes da data da primeira dinâmica, o grupo reuniu-se para que no dia da dinâm
 Rich Picture feito por Isaac Borges
 
 ### **Rich Picture 2**
+
+![Rich Picture 2](https://imgur.com/O9YhLlG.jpg)
+Rich Picture feito por Lucas Vitor
 
 ### **Rich Picture 3**
