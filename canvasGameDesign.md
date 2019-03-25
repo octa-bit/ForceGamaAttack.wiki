@@ -1,5 +1,3 @@
-![Logo](https://i.imgur.com/pHRwj5Y.png)
-
 |Versão|Autor|Descrição|
 |------|-----|---------|
 |1.0|Hiroshi|Canvas Game Design|
