@@ -2,7 +2,6 @@
 ***
 ## Documentos
 * [Game Design Document](https://github.com/rossicler/ForceGamaAttack/wiki/Game-Design-Document/)
-* [Design da Gamificação Baseada no Octalysis](OctalysisFramework)
 
 ## Dinâmica 1
 
@@ -10,6 +9,9 @@
 * [Mapas Mentais](MapaMental)
 * [Fluxograma de Atividades](Fluxograma)
 * [Brainstorming](Brainstorming)
+* [Canvas Gamificado](canvasGamificado)
+* [Canvas Game Design](canvasGameDesign)
+* [Design da Gamificação Baseada no Octalysis](OctalysisFramework)
 
 ## Seminário 1
 
