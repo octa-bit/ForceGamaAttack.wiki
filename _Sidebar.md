@@ -2,6 +2,7 @@
 ***
 ## Documentos
 * [Game Design Document](https://github.com/rossicler/ForceGamaAttack/wiki/Game-Design-Document/)
+* [Design da Gamificação Baseada no Octalysis](OctalysisFramework)
 
 ## Dinâmica 1
 
