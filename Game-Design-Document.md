@@ -60,4 +60,4 @@ Escrito por OctaBit
 -TODO, Descrever fases, poderes e história(caso exista) de cada chefe.
 
 # Referencias
-Scott Rogers, Level Up the Guide to Great Game Design, 2010. Scott Rogers & Sons.
+Scott Rogers, Level Up the Guide to Great Game Design, 2010. John Wiley & Sons.
