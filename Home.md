@@ -22,6 +22,7 @@ Após estudar as tecnologias onde são aplicáveis padrões de projetos (GoFs) e
 |Isaac Borges|11/0121996|@isaacborges|
 |João Lucas|16/0009758|@jlucassr|
 |João Vítor|16/0010195|@joaovitorml|
+|Lucas Hiroshi|16/0034591|@hiroshi18|
 |Lucas Vítor|16/0052432|@Lucas362|
 |Luciano Santos|16/0013321|@lucianosz7|
 |Rossicler Rodrigues|16/0154197|@rossicler|
