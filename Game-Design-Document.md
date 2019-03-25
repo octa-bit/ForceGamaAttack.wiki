@@ -5,7 +5,7 @@ Versão 1.0
 |1.0|Gabriel Viana|Forma Inicial do GDD|
 
 # **Force Gama Attack**
-Escrito por Grupo X
+Escrito por OctaBit
 
 
 ## História
