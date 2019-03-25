@@ -1,5 +1,6 @@
-
+[<img style="display: block; margin: 0 auto;" src="https://i.ibb.co/pKJvNcy/dda1983c-a4e9-44e6-885a-9d939bc024f8.jpg" width=171px height=45px align="middle">]()
 ***
+
 ## Documentos
 * [Game Design Document](https://github.com/rossicler/ForceGamaAttack/wiki/Game-Design-Document/)
 * [Plano de Gamificação](https://github.com/octa-bit/ForceGamaAttack/wiki/Plano-de-Gamifica%C3%A7%C3%A3o/)
