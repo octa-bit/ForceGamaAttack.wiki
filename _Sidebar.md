@@ -13,10 +13,9 @@
 * [Canvas Gamificado](canvasGamificado)
 * [Canvas Game Design](canvasGameDesign)
 * [Design da Gamificação Baseada no Octalysis](OctalysisFramework)
+* [Princípio de Pareto](Pareto)
 
 ## Seminário 1
-
-* [Princípio de Pareto](Pareto)
 
 ***
 
