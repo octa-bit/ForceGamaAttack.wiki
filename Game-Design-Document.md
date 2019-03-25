@@ -9,16 +9,18 @@ Escrito por OctaBit
 
 
 ## História
-- TODO, detalhar backgroundo do jogo (manter autor e data atualizados)
+Em uma galáxia distante, a constante guerra para vencer na vida obrigou desenvolvedores a utilizarem suas linguagens de programação em armas de combate. Aliados com os seus professores, os objetivos desses desenvolvedores é vencer as etapas da vida.
 ### Objetivos do Jogo:
 - TODO
 * Conceito do jogo:
-- TODO listar modelos, mecanicas e gameplay
+O jogo se encontra no genero Space Shooter.
 * Visão Geral da História 
 -TODO, incluir onde se passa o jogo, narrativa e onde o jogador se encontra nisso, desenvolvimento, do inicio ao fim da historia. E como o jogador irá vencer o jogo.
-### Controles do Jogo
+
+## Controles do Jogo
 * Visão geral
--TODO, listar e detalhar as ações do jogador durante o jogo
+
+* TODO, listar e detalhar as ações do jogador durante o jogo
 
 * Sumário dos controles
 -TODO, mapear os controles correspondentes às ações
@@ -31,7 +33,7 @@ Escrito por OctaBit
 ### Front-end
 (Incluir imagens nos tópicos) 
 * Tela inicial(Menu Principal)
--TODO, mostrar todo o conteúdo dos menus de forma detalhada
+* TODO, mostrar todo o conteúdo dos menus de forma detalhada
 * Telas de carregamento
 -TODO,
 * FLuxo das telas
