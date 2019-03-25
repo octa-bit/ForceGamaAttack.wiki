@@ -36,27 +36,27 @@ Escrito por OctaBit
 -TODO,
 * FLuxo das telas
 -TODO, descrever o fluxo das telas no jogo
-# Cameras
+### Cameras
 -TODO, descrever a camera utilizada, justificando a utilização
-# Sistema de HUD
+### Sistema de HUD
 -TODO, descrever a disposição dos elementos na tela de gameplay(Barra de vida, escudo, etc)
-# Personagem(No caso, nave)
+### Nave
 -TODO, descrição de peças, power-ups, inventário, etc
-# Metricas do jogador
+### Metricas do jogador
 -TODO, numero de mortes, eliminações, fases jogadas, etc
-# Recompensas
+### Recompensas
 -TODO, descrever recompensas conquistadas e o que fazer para conquistá-las
-# Pontuação
+### Pontuação
 -TODO, incluir numero de medalhas e pontos e como consegui-los
-# Progressão do Jogo
+### Progressão do Jogo
 -TODO, detalhar progresso conquistado pelo jogador
-# Mecânicas do jogo
+### Mecânicas do jogo
 -TODO, descrever como funcionam as mortes, os poderes especiais, bonus, etc
-# Descrição das fases
+### Descrição das fases
 -TODO, descrever onde se passa, música, recompensas, como chegar àquela fase, etc
-# Inimigos
+### Inimigos
 -TODO, descrever as formas dos inimigos, tipos de ataques e recompensas possíveis por matar determinado inimigo
-# Chefes
+### Chefes
 -TODO, Descrever fases, poderes e história(caso exista) de cada chefe.
 
 # Referencias
