@@ -59,5 +59,5 @@ Escrito por OctaBit
 # Chefes
 -TODO, Descrever fases, poderes e história(caso exista) de cada chefe.
 
-#Referencias
+# Referencias
 Scott Rogers, Level Up the Guide to Great Game Design, 2010. Scott Rogers & Sons.
