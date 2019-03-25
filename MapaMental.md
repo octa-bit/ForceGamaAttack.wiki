@@ -1,6 +1,7 @@
 |Versão|Autor|Descrição|
 |------|-----|---------|
 |1.0|Isaac Borges|Forma Inicial|
+|1.1|João Vítor Morandi|Adição dos mapas mentais 3 e 4|
 
 # **Mapas Mentais**
 
