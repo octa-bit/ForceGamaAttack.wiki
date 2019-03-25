@@ -16,7 +16,9 @@ O estudo dessas mecânicas serve como um indicador de quais são as funcionalida
 
 ## Octalysis e o Force Gama Attack
 
-O Octalysis é formado por 8 núcleos de incentivos, chamados Core Drivers: significado, realização, empoderamento, possessão, influência social, escacês, imprevisibilidade e perda.
+O Octalysis é formado por 8 núcleos de incentivos, chamados Core Drivers: significado, realização, empoderamento, possessão, influência social, escacês, imprevisibilidade e perda, onde cada Core tem um conjunto de técnicas referentes. Segue abaixo um digrama sobre os Cores e algumas de suas técnicas.
+
+![Octalysis Framework](https://i1.wp.com/yukaichou.com/wp-content/uploads/2015/03/octaysis-gamification-framework.png?resize=825%2C510&ssl=1)
 
 O Force Gama Attack utiliza alguma técnica desses Cores:
 
