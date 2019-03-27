@@ -1,4 +1,9 @@
-# Game Skeleton
+|Versão|Autor|Descrição|
+|------|-----|---------|
+|1.0|Luciano Santos|Forma Inicial do Game Skeleton|
+
+# Force Gama Attack
+Escrito por OctaBit
 
 ## 1.0 Game Skeleton
 ### 1.1 Intenção
