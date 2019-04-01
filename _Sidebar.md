@@ -3,7 +3,6 @@
 
 ## Documentos
 * [Game Design Document](https://github.com/rossicler/ForceGamaAttack/wiki/Game-Design-Document/)
-* [Game Skeleton](https://github.com/octa-bit/ForceGamaAttack/wiki/Game-Skeleton)
 * [Plano de Gamificação](https://github.com/octa-bit/ForceGamaAttack/wiki/Plano-de-Gamifica%C3%A7%C3%A3o/)
 
 
