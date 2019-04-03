@@ -1,3 +1,7 @@
+|Versão|Autor|Descrição|
+|------|-----|---------|
+|1.0|Eduardo|Esboço inicial e Introdução|
+
 ## Gerenciamento de Riscos
 
 ### 1. Introdução
