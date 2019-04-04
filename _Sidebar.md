@@ -22,6 +22,8 @@
 ## Dinâmica 2
 
 * [Gerenciamento de Riscos](Gerenciamento-de-Riscos)
+* [Programação Extrema(XP)](Extreme-Programming)
+* [Scrum](Scrum)
 ***
 
 ## Dinâmica 3
