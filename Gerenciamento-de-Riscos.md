@@ -14,3 +14,13 @@ Esse processo pode ser dividido em 7 passos:
 * **Planejamento de Resposta aos Riscos** - estratégias ou alternativas possíveis para reduzir o impacto de riscos;
 * **Implementação de Resposta aos Riscos** - aplicação das respostas acima no projeto;
 * **Monitoramento de Riscos** - engloba os processos anteriores e também mede a eficiência do processo de gerenciamento de riscos.
+
+#### 1.1  Identificação de Riscos
+Usaremos a técnica SWOT (Strengths/Forças, Weaknesses/Fraquezas, Opportunities/Oportunidades & Threats/Ameaças) para melhor identificarmos as possíveis fontes de riscos para o projeto. No método, são avaliadas as forças e fraquezas da equipe como um todo (Strengths/Weaknesses) em comparação das oportunidades que estas características podem afetar o projeto (Opportunities/Threats).
+
+Forças | Fraquezas | Oportunidades | Ameaças
+-------|---------- |---------------|------- |
+Conhecimento de metodologias | Falta de experiência com Java | Possível continuação do jogo após termino da disciplina | Mudança de escopo no projeto 
+Integração da equipe | Criação da engine do hogo | Aplicação de gamificação no desenvolvimento do projeto | Disponibilidade da equipe 
+Entusiasmo com o projeto | &nbsp; | &nbsp; | Atrasos e imprevistos
+Conhecimento de conceitos de gamificação | &nbsp; | &nbsp; | Calendário acadêmico
