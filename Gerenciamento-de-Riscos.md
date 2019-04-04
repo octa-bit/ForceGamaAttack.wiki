@@ -15,7 +15,8 @@ Esse processo pode ser dividido em 7 passos:
 * **Implementação de Resposta aos Riscos** - aplicação das respostas acima no projeto;
 * **Monitoramento de Riscos** - engloba os processos anteriores e também mede a eficiência do processo de gerenciamento de riscos.
 
-#### 1.1  Identificação de Riscos
+### 2. Etapas
+#### 2.1  Identificação de Riscos
 Usaremos a técnica SWOT (Strengths/Forças, Weaknesses/Fraquezas, Opportunities/Oportunidades & Threats/Ameaças) para melhor identificarmos as possíveis fontes de riscos para o projeto. No método, são avaliadas as forças e fraquezas da equipe como um todo (Strengths/Weaknesses) em comparação das oportunidades que estas características podem afetar o projeto (Opportunities/Threats).
 
 Forças | Fraquezas | Oportunidades | Ameaças
@@ -25,8 +26,11 @@ Integração da equipe | Criação da engine do hogo | Aplicação de gamificaç
 Entusiasmo com o projeto | &nbsp; | &nbsp; | Atrasos e imprevistos
 Conhecimento de conceitos de gamificação | &nbsp; | &nbsp; | Calendário acadêmico
 
-### 1.2 Análise Qualitativa de Riscos
+#### 2.2 Análise Qualitativa de Riscos
 A análise qualitativa de risco, com base no seu escore de probabilidade de ocorrência e impacto, será feita com ajuda de nossa Matriz de Probabilidade X Impacto, tão quanto como pela Estrutura Analítica de Risco (EAR).
 
-### 1.3 Análise Quantitiva de Riscos
+#### 2.3 Análise Quantitiva de Riscos
 Com base no resultado da análise qualitativa e sua ocorrência no projeto, será feita a análise quantitativa de risco para que sejam otimizadas as prioridades de resposta a riscos.
+
+#### 2.4 Planejamento de Resposta aos Riscos
+Antes de serem aplicadas as respostas, estas serão planejadas nesta etapa com base nos resultados posteriores. Assim, serão delegados papéis e responsabilidades acerca às estrategiás e/ou alternativos escolhidas para o devido risco.
