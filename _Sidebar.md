@@ -21,6 +21,7 @@
 
 ## Dinâmica 2
 
+* [Gerenciamento de Riscos](Gerenciamento-de-Riscos)
 ***
 
 ## Dinâmica 3
