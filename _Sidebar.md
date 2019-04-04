@@ -25,6 +25,7 @@
 * [Programação Extrema(XP)](Extreme-Programming)
 * [Scrum](Scrum)
 * [Open Up](Open-Up)
+* [Diagrama BPMN da Metodologia](Diagrama-metodologia)
 ***
 
 ## Dinâmica 3
