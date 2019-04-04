@@ -24,3 +24,6 @@ Conhecimento de metodologias | Falta de experiência com Java | Possível contin
 Integração da equipe | Criação da engine do hogo | Aplicação de gamificação no desenvolvimento do projeto | Disponibilidade da equipe 
 Entusiasmo com o projeto | &nbsp; | &nbsp; | Atrasos e imprevistos
 Conhecimento de conceitos de gamificação | &nbsp; | &nbsp; | Calendário acadêmico
+
+### 1.2 Análise Qualitativa de Riscos
+A análise qualitativa de risco, com base no seu escore de probabilidade de ocorrência e impacto, será feita com ajuda de nossa Matriz de Probabilidade X Impacto, tão quanto como pela Estrutura Analítica de Risco (EAR).
