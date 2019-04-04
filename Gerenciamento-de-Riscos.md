@@ -2,6 +2,7 @@
 |------|-----|---------|
 |1.0|Eduardo|Esboço inicial e Introdução|
 |1.0|Eduardo|Etapas|
+|1.0|Eduardo|Matriz de Probabilidade e Impacto|
 
 ## Gerenciamento de Riscos
 
