@@ -1,6 +1,7 @@
 |Versão|Autor|Descrição|
 |------|-----|---------|
 |1.0|Eduardo|Esboço inicial e Introdução|
+|1.0|Eduardo|Etapas|
 
 ## Gerenciamento de Riscos
 
@@ -22,7 +23,7 @@ Usaremos a técnica SWOT (Strengths/Forças, Weaknesses/Fraquezas, Opportunities
 Forças | Fraquezas | Oportunidades | Ameaças
 -------|---------- |---------------|------- |
 Conhecimento de metodologias | Falta de experiência com Java | Possível continuação do jogo após termino da disciplina | Mudança de escopo no projeto 
-Integração da equipe | Criação da engine do hogo | Aplicação de gamificação no desenvolvimento do projeto | Disponibilidade da equipe 
+Integração da equipe | Criação da engine do jogo | Aplicação de gamificação no desenvolvimento do projeto | Disponibilidade da equipe 
 Entusiasmo com o projeto | &nbsp; | &nbsp; | Atrasos e imprevistos
 Conhecimento de conceitos de gamificação | &nbsp; | &nbsp; | Calendário acadêmico
 
