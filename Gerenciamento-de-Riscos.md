@@ -34,3 +34,9 @@ Com base no resultado da análise qualitativa e sua ocorrência no projeto, ser�
 
 #### 2.4 Planejamento de Resposta aos Riscos
 Antes de serem aplicadas as respostas, estas serão planejadas nesta etapa com base nos resultados posteriores. Assim, serão delegados papéis e responsabilidades acerca às estrategiás e/ou alternativos escolhidas para o devido risco.
+
+#### 2.5 Implentação de Respostas aos Riscos
+Esta etapa consiste na aplicação do que foi planejado para os riscos anteriormente.
+
+#### 2.6 Monitoramento de Riscos
+Haverá um acompanhamento dos riscos já avaliados caso voltem a ocorrer ou suas respostas não tenham sido suficientes, assim como a identificação de novos riscos, replanejamento e avaliação de todas as etapas anteriores.
