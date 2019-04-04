@@ -44,6 +44,8 @@ Esta etapa consiste na aplicação do que foi planejado para os riscos anteriorm
 Haverá um acompanhamento dos riscos já avaliados caso voltem a ocorrer ou suas respostas não tenham sido suficientes, assim como a identificação de novos riscos, replanejamento e avaliação de todas as etapas anteriores.
 
 ### 3. Matriz de Probabilidade e Impacto
+![Exemplo de Matriz de Probabilidade e Impacto com pesos](https://i.imgur.com/ubzGmfX.png)
+
 A matriz de probabilidade e impacto será usada para avaliar os riscos quanto a chance daquele risco acontecer (Probabilidade) contra seu impacto para a integridade do projeto (Impacto). Serão priorizados os riscos que obtiverem maiores valores em abas as categorias a fim de otimizar o processo de gerenciamento de riscos.
 Para essa avaliação, serão levados em conta critérios como tempo, escopo, custo e qualidade.
 
