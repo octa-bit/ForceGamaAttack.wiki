@@ -29,7 +29,7 @@
 ***
 
 ## Dinâmica 3
-
+* [Diagrama de Classe](Diagrama-classe)
 
 ***
 
