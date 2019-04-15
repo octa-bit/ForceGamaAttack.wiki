@@ -30,6 +30,7 @@
 
 ## Dinâmica 3
 * [Diagrama de Classe](Diagrama-classe)
+- [Diagrama de Pacotes](Diagrama-de-Pacotes)
 
 ***
 
