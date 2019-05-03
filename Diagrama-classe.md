@@ -1,6 +1,7 @@
 |Versão|Autor|Descrição|
 |------|-----|---------|
 |1.0|João Lucas|Diagramas de Classe|
+|1.1|João Vítor|Diagrama JPlay|
 
 ## 1. Diagrama de Classe Principal
 
