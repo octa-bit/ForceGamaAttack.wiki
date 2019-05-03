@@ -2,7 +2,7 @@
 |------|-----|---------|
 |1.0|João Lucas|Diagramas de Classe|
 
-# Diagrama de Classe
+## 1. Diagrama de Classe Principal
 
 ### Diagrama de Classe - Versão 1.0 
 
@@ -15,5 +15,11 @@
 ### Diagrama de Classe - Versão 1.2 
 
 ![Diagrama 3](https://i.imgur.com/9p1ZKn4.png)
+
+## 2. Diagrama de Classes da JPlay
+
+### Versão 1.0
+
+![Diagrama JPlay](https://i.imgur.com/Aoflhxh.jpg)
 
 ### Bibliografia
