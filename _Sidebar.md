@@ -36,6 +36,7 @@
 
 ## Dinâmica 4
 
+* [Diagrama de Atividades](Diagrama-de-atividades)
 
 ***
 
