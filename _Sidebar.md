@@ -4,7 +4,7 @@
 ## Documentos
 * [Game Design Document](https://github.com/rossicler/ForceGamaAttack/wiki/Game-Design-Document/)
 * [Plano de Gamificação](https://github.com/octa-bit/ForceGamaAttack/wiki/Plano-de-Gamifica%C3%A7%C3%A3o/)
-
+* [Backlog do Produto](Backlog)
 
 ## Dinâmica 1
 
