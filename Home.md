@@ -1,5 +1,13 @@
 # Bem-vindo(a) a Force Gama Attack (F.G.A.) Wiki!
-
+---
+---
+---
+---
+# ATENÇÃO! ESTA WIKI ESTÁ DESATUALIZADA. PARA TODA A DOCUMENTAÇÃO ATUALIZADA DO PROJETO, ACESSAR O LINK https://octa-bit.github.io/ForceGamaAttack/
+---
+---
+---
+---
 ## Sobre a F.G.A.
 
 Este projeto foi concebido no contexto da disciplina de Arquitetura e Desenho de Software da Faculdade do Gama (FGA), Universidade de Brasília. O jogo tem como proposta exercitar e aplicar conhecimentos relativos ao assuntos de projeto de Software, como padrões de projeto.
